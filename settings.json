@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24T05:52:02.721Z",
+  "updated": "2026-12-01T01:04:28.817Z",
   "updatedBy": "컴퓨터",
   "channels": [
     {
@@ -72,6 +72,12 @@
     {
       "id": "UCx_dzPI6efSohgtOkAG43-A",
       "name": "EBS 키즈",
+      "on": true,
+      "weight": 2
+    },
+    {
+      "id": "UCUyOOQKJxRhzxrPOSLArYTA",
+      "name": "UCUyOOQKJxRhzxrPOSLArYTA",
       "on": true,
       "weight": 2
     }
