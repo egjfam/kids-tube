@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T01:04:28.817Z",
+  "updated": "2026-12-01T01:05:01.747Z",
   "updatedBy": "컴퓨터",
   "channels": [
     {
@@ -78,6 +78,12 @@
     {
       "id": "UCUyOOQKJxRhzxrPOSLArYTA",
       "name": "UCUyOOQKJxRhzxrPOSLArYTA",
+      "on": true,
+      "weight": 2
+    },
+    {
+      "id": "UCj7mQxv2dAm6mhyx8-kb5Xw",
+      "name": "UCj7mQxv2dAm6mhyx8-kb5Xw",
       "on": true,
       "weight": 2
     }
