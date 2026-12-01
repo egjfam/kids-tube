@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-01T01:05:37.867Z",
+  "updated": "2026-12-01T01:09:42.319Z",
   "updatedBy": "컴퓨터",
   "channels": [
     {
@@ -90,6 +90,12 @@
     {
       "id": "UCHAL_UurzMKDyrpddriiuXA",
       "name": "UCHAL_UurzMKDyrpddriiuXA",
+      "on": true,
+      "weight": 2
+    },
+    {
+      "id": "UC513PdAP2-jWkJunTh5kXRw",
+      "name": "UC513PdAP2-jWkJunTh5kXRw",
       "on": true,
       "weight": 2
     }
